@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4 0)
 		(layer "F.SilkS")
-		(uuid "1616ca0d-fbb9-48e3-9070-7cddcb6cbaf1")
+		(uuid "d73ca6b0-4208-4e20-a0e4-af4630117d46")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "IND-SMD_L2.0-W1.6"
 		(at 0 4 0)
 		(layer "F.Fab")
-		(uuid "4ff56df2-6fce-45e5-9e5b-deefe1df1f40")
+		(uuid "8b6b7402-6638-450c-8bda-a58530ab23e0")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fcad93ba-6fc0-4f4e-83e0-4e607ce40e41")
+		(uuid "493201e1-e2bf-48b2-94ec-1b43ee8dc471")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5267b59f-a8ad-4e41-a2b5-64606e8b00e0")
+		(uuid "9fff1030-d9d0-46a2-8776-26cf2eea3397")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -58,7 +58,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "ea989009-de04-4ce9-9be7-fb5aa616c3a3")
+		(uuid "24227ccd-d422-4529-889e-6a7dd1f5fd21")
 	)
 	(fp_rect
 		(start -1.473 -1.001)
@@ -69,7 +69,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "978a57ff-25a3-43c0-b0cf-077730b6853d")
+		(uuid "c69b80d0-8e1e-4f7a-a2e6-3df6849a61bb")
 	)
 	(fp_circle
 		(center 1 -0.8)
@@ -80,12 +80,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "7e26aec3-7071-4f3c-9742-311393d1700b")
+		(uuid "c846f818-ef66-4118-934b-aad44ca4bf73")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "9a62b0fc-ce5e-414e-a4e8-062f9a82ea30")
+		(uuid "78e69ab8-c74d-4ea8-9d3a-853860dd16bd")
 		(effects
 			(font
 				(size 1 1)
@@ -97,16 +97,16 @@
 		(at 0.83 0)
 		(size 1 1.72)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "472aa160-5bce-48e1-a7db-9e672b4ff6f6")
+		(uuid "ab847bb2-6f6c-4d16-b434-16e976ce1b7e")
 	)
 	(pad "2" smd rect
 		(at -0.83 0)
 		(size 1 1.72)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "2a7e1833-362a-4ab9-8bfd-d4c8e87aaa68")
+		(uuid "2d2376fa-5ccf-4201-9f8d-52ff4f0b4243")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3dshapes/IND-SMD_L2.0-W1.6-H1.1.step"
+	(model "${KIPRJMOD}/3d/IND-SMD_L2.0-W1.6-H1.1.step"
 		(offset
 			(xyz 0 0 -0)
 		)
