@@ -132,7 +132,7 @@
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
         "track_angle": "error",
-        "track_dangling": "warning",
+        "track_dangling": "error",
         "track_not_centered_on_via": "ignore",
         "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
@@ -141,7 +141,7 @@
         "tuning_profile_track_geometries": "ignore",
         "unconnected_items": "error",
         "unresolved_variable": "error",
-        "via_dangling": "warning",
+        "via_dangling": "error",
         "zones_intersect": "error"
       },
       "rules": {
@@ -158,7 +158,7 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.2,
+        "min_through_hole_diameter": 0.3,
         "min_track_width": 0.2,
         "min_via_annular_width": 0.05,
         "min_via_diameter": 0.3,
@@ -553,7 +553,7 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "tuning_profile": "",
-        "via_diameter": 0.6,
+        "via_diameter": 0.5,
         "via_drill": 0.3,
         "wire_width": 6
       }
@@ -867,7 +867,7 @@
         "uuid": "c8a46b3e-d892-4950-9728-49cb8c39f49f"
       }
     ],
-    "used_designators": "TP3,TP9,TP14-17,TP21,Q2,U3-5,U7-8,U10-11,U13,C3-5,C7-9,C12-18,C20,C23-25,C27-60,FB1-2,SW1-2,D6,#PWR1-2,#PWR38,#PWR53-69,#PWR71,#PWR79-80,#PWR82,Y1-4,R6-7,R10-15,R19-21,R27-28,R31-44,H1-4,X1,USB1-2,L2-4,J4-7,J10,J15,J17",
+    "used_designators": "TP3,TP9,TP14-17,TP21,Q2,U1-8,U10-11,U13,C3-5,C7-9,C12-18,C20,C23-25,C27-60,FB1-2,SW1-2,D6,#PWR1-2,#PWR38,#PWR53-69,#PWR71,#PWR79-80,#PWR82,Y1-4,R6-7,R10-15,R19-21,R27-28,R31-44,H1-4,X1,USB1-2,L2-4,J4-7,J10,J15,J17",
     "variants": []
   },
   "sheets": [
