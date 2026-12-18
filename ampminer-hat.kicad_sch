@@ -6928,55 +6928,42 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "TLV74311PDBVR_1"
+		(symbol "R_Small_US_8"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 7.62 0)
+			(property "Reference" "R"
+				(at 0.762 0.508 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "TLV74311PDBVR"
-				(at 0 -7.62 0)
+			(property "Value" "R_Small_US"
+				(at 0.762 -1.016 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" "ampminer:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/New-Arrivals_Texas-Instruments-Texas-Instruments-TLV74311PDBVR_C485147.html"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6987,8 +6974,8 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C485147"
-				(at 0 -15.24 0)
+			(property "Datasheet" ""
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -6998,20 +6985,356 @@
 					)
 				)
 			)
-			(symbol "TLV74311PDBVR_1_0_1"
-				(rectangle
-					(start -7.62 5.08)
-					(end 5.08 -5.08)
+			(property "Description" "Resistor, small US symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "r resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Small_US_8_1_1"
+				(polyline
+					(pts
+						(xy 0 1.524) (xy 1.016 1.143) (xy 0 0.762) (xy -1.016 0.381) (xy 0 0)
+					)
 					(stroke
 						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 1.016 -0.381) (xy 0 -0.762) (xy -1.016 -1.143) (xy 0 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.016)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.016)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R_Small_US_9"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0.762 0.508 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "R_Small_US"
+				(at 0.762 -1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, small US symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "r resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Small_US_9_1_1"
+				(polyline
+					(pts
+						(xy 0 1.524) (xy 1.016 1.143) (xy 0 0.762) (xy -1.016 0.381) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 1.016 -0.381) (xy 0 -0.762) (xy -1.016 -1.143) (xy 0 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.016)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.016)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Regulator_Linear:TLV75801PDBV"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -3.81 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TLV75801PDBV"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 8.255 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv758p.pdf"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "500mA Low-Dropout Linear Regulator, Adjustable Output, SOT-23-5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "ldo positive"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TLV75801PDBV_0_1"
+				(rectangle
+					(start 5.08 -5.08)
+					(end -5.08 5.08)
+					(stroke
+						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type background)
 					)
 				)
-				(pin unspecified line
-					(at -10.16 2.54 0)
+			)
+			(symbol "TLV75801PDBV_1_1"
+				(pin power_in line
+					(at -7.62 2.54 0)
 					(length 2.54)
 					(name "IN"
 						(effects
@@ -7028,8 +7351,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -10.16 -2.54 0)
+				(pin power_in line
+					(at 0 -7.62 90)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -7046,8 +7369,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -10.16 0 0)
+				(pin input line
+					(at -7.62 0 0)
 					(length 2.54)
 					(name "EN"
 						(effects
@@ -7064,10 +7387,10 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 7.62 -2.54 180)
 					(length 2.54)
-					(name "NC"
+					(name "FB"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7082,7 +7405,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_out line
 					(at 7.62 2.54 180)
 					(length 2.54)
 					(name "OUT"
@@ -7101,7 +7424,6 @@
 					)
 				)
 			)
-			(symbol "TLV74311PDBVR_1_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "ampminer:10.0QHHTZB6.3"
@@ -12002,6 +12324,16 @@
 		)
 		(uuid "d013b2a9-acf3-4a68-a170-2f82790e759e")
 	)
+	(text "1.1 V = 0.55 V x (1 + R47/R48)"
+		(exclude_from_sim no)
+		(at 393.7 294.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e0a5f381-a424-4312-8dd0-d3ba8bcca668")
+	)
 	(text "ILED = 200mV / 4.99R = 40mA (10 LEDs, ~15V).\nLCD_BL: PWM dimming, low = backlight off.\nTPS61160A open-LED protection at 26V."
 		(exclude_from_sim no)
 		(at 459.74 150 0)
@@ -12079,6 +12411,12 @@
 		(uuid "1156b9ab-5e37-406a-aa1a-5779a43c1096")
 	)
 	(junction
+		(at 398.78 278.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "148bd4f4-92ba-47d6-8940-96335774aafd")
+	)
+	(junction
 		(at 405.13 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12089,6 +12427,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1d3398a3-8e39-4f3d-97ac-8d049751ed5d")
+	)
+	(junction
+		(at 398.78 290.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e72cb57-75ad-457e-a05e-9eae3aaccb08")
 	)
 	(junction
 		(at 201.93 278.13)
@@ -12235,12 +12579,6 @@
 		(uuid "568c420f-6663-49c6-8980-971c363f4af5")
 	)
 	(junction
-		(at 424.18 290.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "572f6d60-906b-4af0-8d37-75ae983e73fa")
-	)
-	(junction
 		(at 100.33 353.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12299,6 +12637,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6c7f6f97-5c39-4d9c-bdbf-95d2aff7b297")
+	)
+	(junction
+		(at 398.78 283.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6d535cd0-7f93-414c-8cb3-7d2807f80b43")
 	)
 	(junction
 		(at 335.28 97.79)
@@ -12481,12 +12825,6 @@
 		(uuid "ad80b3ed-a69a-4708-b67c-0ed5b6342ee3")
 	)
 	(junction
-		(at 400.05 278.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aea7c281-7fb6-41da-b109-59842ada1304")
-	)
-	(junction
 		(at 365.76 292.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12499,6 +12837,12 @@
 		(uuid "b1215edc-84a4-4f44-8d58-ea0a52f4ce6c")
 	)
 	(junction
+		(at 411.48 290.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b4a16476-3c00-400f-afca-c30c669e1fd7")
+	)
+	(junction
 		(at 100.33 332.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12509,6 +12853,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6942b0c-47f6-4b3f-bb30-1bb22881a997")
+	)
+	(junction
+		(at 393.7 278.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b6d73ed2-9bab-453b-8d4d-3f376e69f17a")
 	)
 	(junction
 		(at 316.23 278.13)
@@ -12801,10 +13151,6 @@
 		(uuid "9ff7264d-469e-482b-95fe-75d044e02d51")
 	)
 	(no_connect
-		(at 403.86 283.21)
-		(uuid "af9690d0-a401-4ba8-a891-f929a3c5f796")
-	)
-	(no_connect
 		(at 248.92 375.92)
 		(uuid "cb14a97f-cfde-4e1d-ac4f-36d9e1f5f77f")
 	)
@@ -12998,6 +13344,16 @@
 	)
 	(wire
 		(pts
+			(xy 411.48 288.29) (xy 411.48 290.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "075194ac-1981-41f1-93c0-7dcc2b2d367a")
+	)
+	(wire
+		(pts
 			(xy 185.42 278.13) (xy 190.5 278.13)
 		)
 		(stroke
@@ -13185,16 +13541,6 @@
 			(type default)
 		)
 		(uuid "0f768a7d-9298-412c-8112-df195ba07bf0")
-	)
-	(wire
-		(pts
-			(xy 424.18 283.21) (xy 424.18 290.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f994e8b-7494-4f1a-a048-3e547ea3cf21")
 	)
 	(wire
 		(pts
@@ -13948,6 +14294,16 @@
 	)
 	(wire
 		(pts
+			(xy 419.1 278.13) (xy 422.91 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a4d416c-54c2-4bf9-b22c-3e12c0c8514d")
+	)
+	(wire
+		(pts
 			(xy 287.02 49.53) (xy 287.02 46.99)
 		)
 		(stroke
@@ -14168,6 +14524,16 @@
 	)
 	(wire
 		(pts
+			(xy 419.1 280.67) (xy 422.91 280.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "477f9131-d3ea-49f9-990d-5e1ec714494c")
+	)
+	(wire
+		(pts
 			(xy 295.91 287.02) (xy 306.07 287.02)
 		)
 		(stroke
@@ -14235,16 +14601,6 @@
 			(type default)
 		)
 		(uuid "4ccd26f8-7bb7-4c48-bd32-8854a63826d4")
-	)
-	(wire
-		(pts
-			(xy 400.05 290.83) (xy 424.18 290.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d7955b2-3a6e-4aad-a2fb-8a4f1cf62df6")
 	)
 	(wire
 		(pts
@@ -14358,7 +14714,7 @@
 	)
 	(wire
 		(pts
-			(xy 389.89 278.13) (xy 400.05 278.13)
+			(xy 389.89 278.13) (xy 403.86 278.13)
 		)
 		(stroke
 			(width 0)
@@ -14475,16 +14831,6 @@
 			(type default)
 		)
 		(uuid "5bc2beb3-0901-46cf-99a9-2e42e82711e5")
-	)
-	(wire
-		(pts
-			(xy 400.05 278.13) (xy 403.86 278.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5be58a25-9387-4672-9a5a-0002e6f4efc0")
 	)
 	(wire
 		(pts
@@ -15178,6 +15524,16 @@
 	)
 	(wire
 		(pts
+			(xy 398.78 283.21) (xy 403.86 283.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88d97920-1490-4d49-b784-2b72bf81f426")
+	)
+	(wire
+		(pts
 			(xy 337.82 278.13) (xy 337.82 279.4)
 		)
 		(stroke
@@ -15228,16 +15584,6 @@
 	)
 	(wire
 		(pts
-			(xy 424.18 290.83) (xy 427.99 290.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ba8c213-21c5-4ad2-beeb-d7a2c5a08af6")
-	)
-	(wire
-		(pts
 			(xy 477.52 139.7) (xy 477.52 140.97)
 		)
 		(stroke
@@ -15275,6 +15621,16 @@
 			(type default)
 		)
 		(uuid "8daf5578-54c7-4ddd-a6fe-fba93a6d8b58")
+	)
+	(wire
+		(pts
+			(xy 398.78 288.29) (xy 398.78 290.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e0b3529-9f22-47f7-abb1-18bae9cb68c8")
 	)
 	(wire
 		(pts
@@ -15325,6 +15681,16 @@
 			(type default)
 		)
 		(uuid "90658eb5-789e-4eab-bf9e-10e326a354cd")
+	)
+	(wire
+		(pts
+			(xy 393.7 287.02) (xy 393.7 290.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90beaaa9-7e5c-4640-a478-a7fa2e35c98d")
 	)
 	(wire
 		(pts
@@ -15608,16 +15974,6 @@
 	)
 	(wire
 		(pts
-			(xy 421.64 278.13) (xy 422.91 278.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a356ca21-e859-4462-8f3a-0fef12a1e4ac")
-	)
-	(wire
-		(pts
 			(xy 495.3 292.1) (xy 482.6 292.1)
 		)
 		(stroke
@@ -15655,16 +16011,6 @@
 			(type solid)
 		)
 		(uuid "a4df05d4-185f-456f-8c3b-119763ea46dc")
-	)
-	(wire
-		(pts
-			(xy 400.05 287.02) (xy 400.05 290.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a520c50c-cf33-4a56-bb0f-696d25aade9e")
 	)
 	(wire
 		(pts
@@ -15855,16 +16201,6 @@
 			(type default)
 		)
 		(uuid "b155fa2d-9374-4156-9f25-2e961fdac7cd")
-	)
-	(wire
-		(pts
-			(xy 421.64 283.21) (xy 424.18 283.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b23baf04-d3f2-47be-aece-d944c96c46db")
 	)
 	(wire
 		(pts
@@ -16398,6 +16734,16 @@
 	)
 	(wire
 		(pts
+			(xy 393.7 290.83) (xy 427.99 290.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d14c1442-a86d-4c2c-98b0-0952a9038ae8")
+	)
+	(wire
+		(pts
 			(xy 335.28 139.7) (xy 335.28 144.78)
 		)
 		(stroke
@@ -16768,6 +17114,16 @@
 	)
 	(wire
 		(pts
+			(xy 393.7 278.13) (xy 393.7 281.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e999f5cf-63c3-4446-a9cf-ced37b55bdf1")
+	)
+	(wire
+		(pts
 			(xy 495.3 200.66) (xy 482.6 200.66)
 		)
 		(stroke
@@ -16825,16 +17181,6 @@
 			(type default)
 		)
 		(uuid "ec078c4b-90fa-40ff-b35a-224b8ac9ff1f")
-	)
-	(wire
-		(pts
-			(xy 421.64 280.67) (xy 422.91 280.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec5c20ab-c3a5-43d1-b420-31550faa75e2")
 	)
 	(wire
 		(pts
@@ -16955,16 +17301,6 @@
 			(type default)
 		)
 		(uuid "f6f4a2c3-50f8-4e59-a8b2-39660abce54e")
-	)
-	(wire
-		(pts
-			(xy 400.05 281.94) (xy 400.05 278.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f787c249-bd04-4e4d-898b-312e8179d0d7")
 	)
 	(wire
 		(pts
@@ -18455,107 +18791,6 @@
 		)
 	)
 	(symbol
-		(lib_name "TLV74311PDBVR_1")
-		(lib_id "ampminer:TLV74311PDBVR")
-		(at 411.48 280.67 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "03180170-c0d2-4c72-b7ec-8c8e3bb5c426")
-		(property "Reference" "U2"
-			(at 412.75 270.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TLV74311PDBVR"
-			(at 412.75 273.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ampminer:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL"
-			(at 411.48 290.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/New-Arrivals_Texas-Instruments-Texas-Instruments-TLV74311PDBVR_C485147.html"
-			(at 411.48 293.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 411.48 280.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C485147"
-			(at 411.48 295.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "12a6ada1-5b5c-4f67-a6ce-87ef01f85f61")
-		)
-		(pin "4"
-			(uuid "e15c3be5-879c-40f0-9900-4efd1650f0a8")
-		)
-		(pin "1"
-			(uuid "ece5186b-c659-4745-96e5-5d24d4947dec")
-		)
-		(pin "2"
-			(uuid "ed2ab3db-328e-40aa-9444-9d729c7cd3a6")
-		)
-		(pin "5"
-			(uuid "ef6e5299-a34f-462a-bd68-8f3863476d60")
-		)
-		(instances
-			(project "ampminer-hat"
-				(path "/c8a46b3e-d892-4950-9728-49cb8c39f49f"
-					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 405.13 157.48 270)
 		(mirror x)
@@ -18886,6 +19121,104 @@
 			(project "ampminer-hat"
 				(path "/c8a46b3e-d892-4950-9728-49cb8c39f49f"
 					(reference "C55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Regulator_Linear:TLV75801PDBV")
+		(lib_id "Regulator_Linear:TLV75801PDBV")
+		(at 411.48 280.67 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0696a1d9-aeb0-43bd-b925-1dcaad357f70")
+		(property "Reference" "U2"
+			(at 411.48 270.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV75801PDBVR"
+			(at 411.48 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 411.48 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv758p.pdf"
+			(at 411.48 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "500mA Low-Dropout Linear Regulator, Adjustable Output, SOT-23-5"
+			(at 411.48 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2877852"
+			(at 411.48 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "MPN" "TLV75801PDBVR"
+			(at 411.48 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "f2960d88-7e59-479b-a479-66f53012a875")
+		)
+		(pin "2"
+			(uuid "1be3b372-4e78-4402-a228-a756c7accf9c")
+		)
+		(pin "3"
+			(uuid "6ac76e7f-35f9-42f5-93f5-e8295576c96b")
+		)
+		(pin "4"
+			(uuid "82124201-07c8-4465-81fb-87057bd4ab76")
+		)
+		(pin "5"
+			(uuid "170742b4-c46c-49e6-b449-d8d6155c71c7")
+		)
+		(instances
+			(project "ampminer-hat"
+				(path "/c8a46b3e-d892-4950-9728-49cb8c39f49f"
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -19272,7 +19605,7 @@
 				)
 			)
 		)
-		(property "Value" "LESD8LH5.0CT5G"
+		(property "Value" "UDD32C05L01"
 			(at 90.424 349.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19337,7 +19670,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C552574"
+		(property "LCSC" "C78440"
 			(at 100.33 347.98 0)
 			(hide yes)
 			(show_name no)
@@ -19380,6 +19713,12 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MPN" "UDD32C05L01"
+			(at 100.33 347.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 		)
 		(pin "1"
 			(uuid "3e24bcd5-c878-4bb6-bfa2-718600a20921")
@@ -21789,7 +22128,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ampminer:CRYSTAL-SMD_4P-L2.5-W2.0-BL-A"
+		(property "Footprint" "Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm"
 			(at 205.74 328.93 0)
 			(hide yes)
 			(show_name no)
@@ -21886,7 +22225,7 @@
 				)
 			)
 		)
-		(property "Value" "PESD5V0U1BA"
+		(property "Value" "UDD32C05L01"
 			(at 359.2 330.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21929,7 +22268,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C552574"
+		(property "LCSC" "C78440"
 			(at 350.52 328.93 0)
 			(hide yes)
 			(show_name no)
@@ -21940,7 +22279,7 @@
 				)
 			)
 		)
-		(property "MPN" "PESD5V0U1BA,115"
+		(property "MPN" "UDD32C05L01"
 			(at 350.52 328.93 0)
 			(hide yes)
 			(show_name no)
@@ -25827,7 +26166,7 @@
 				)
 			)
 		)
-		(property "Value" "LESD8LH5.0CT5G"
+		(property "Value" "UDD32C05L01"
 			(at 115.316 349.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25892,7 +26231,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C552574"
+		(property "LCSC" "C78440"
 			(at 105.41 347.98 0)
 			(hide yes)
 			(show_name no)
@@ -25935,6 +26274,12 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MPN" "UDD32C05L01"
+			(at 105.41 347.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 		)
 		(pin "1"
 			(uuid "7cc6e90b-a796-4512-a253-1f85bada530f")
@@ -28745,7 +29090,7 @@
 				)
 			)
 		)
-		(property "Value" "PESD5V0U1BA"
+		(property "Value" "UDD32C05L01"
 			(at 336.3 330.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28788,7 +29133,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C552574"
+		(property "LCSC" "C78440"
 			(at 345.44 328.93 0)
 			(hide yes)
 			(show_name no)
@@ -28799,7 +29144,7 @@
 				)
 			)
 		)
-		(property "MPN" "PESD5V0U1BA,115"
+		(property "MPN" "UDD32C05L01"
 			(at 345.44 328.93 0)
 			(hide yes)
 			(show_name no)
@@ -29331,7 +29676,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 400.05 284.48 0)
+		(at 393.7 284.48 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -29342,7 +29687,7 @@
 		(dnp no)
 		(uuid "af3689f9-2fd1-46b2-a3d7-dd6876c23066")
 		(property "Reference" "C47"
-			(at 393.954 283.464 0)
+			(at 387.604 283.464 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29353,7 +29698,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 393.954 285.75 0)
+			(at 387.604 285.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29364,7 +29709,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 400.05 284.48 0)
+			(at 393.7 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29375,7 +29720,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 400.05 284.48 0)
+			(at 393.7 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29386,7 +29731,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 400.05 284.48 0)
+			(at 393.7 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29397,7 +29742,7 @@
 			)
 		)
 		(property "Part Description" "Capacitor, Ceramic, 1µF, ±10%, 6.3V, X5R, 0402 (1005m)"
-			(at 400.05 284.48 0)
+			(at 393.7 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29408,7 +29753,7 @@
 			)
 		)
 		(property "Field8" ""
-			(at 400.05 284.48 0)
+			(at 393.7 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29419,7 +29764,7 @@
 			)
 		)
 		(property "Dist. P/N" "478-KGM05AR50J105KHTR-ND"
-			(at 400.05 284.48 0)
+			(at 393.7 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29430,7 +29775,7 @@
 			)
 		)
 		(property "Distributor" "Digikey"
-			(at 400.05 284.48 0)
+			(at 393.7 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29441,7 +29786,7 @@
 			)
 		)
 		(property "Manf. P/N" "04026D105KAT2A"
-			(at 400.05 284.48 0)
+			(at 393.7 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29452,7 +29797,7 @@
 			)
 		)
 		(property "MANUFACTURER" ""
-			(at 400.05 284.48 0)
+			(at 393.7 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29463,7 +29808,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 400.05 284.48 0)
+			(at 393.7 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29474,7 +29819,7 @@
 			)
 		)
 		(property "PARTREV" ""
-			(at 400.05 284.48 0)
+			(at 393.7 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29485,7 +29830,7 @@
 			)
 		)
 		(property "STANDARD" ""
-			(at 400.05 284.48 0)
+			(at 393.7 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29496,7 +29841,7 @@
 			)
 		)
 		(property "ME" ""
-			(at 400.05 284.48 0)
+			(at 393.7 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29507,7 +29852,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 400.05 284.48 0)
+			(at 393.7 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29518,7 +29863,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
-			(at 400.05 284.48 0)
+			(at 393.7 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29908,6 +30253,89 @@
 			(project "ampminer-hat"
 				(path "/c8a46b3e-d892-4950-9728-49cb8c39f49f"
 					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "R_Small_US_8")
+		(lib_id "Device:R_Small_US")
+		(at 398.78 280.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b4ce7907-7b71-4bf7-b5ae-e54a74674866")
+		(property "Reference" "R47"
+			(at 400.56 279.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 400.56 281.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 398.78 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Datasheet" ""
+			(at 398.78 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 398.78 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 398.78 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "ffc05c63-e531-4a79-b667-f57740501799")
+		)
+		(pin "2"
+			(uuid "60f79a50-d7c9-41ac-91ab-cb1c3b33c99f")
+		)
+		(instances
+			(project "ampminer-hat"
+				(path "/c8a46b3e-d892-4950-9728-49cb8c39f49f"
+					(reference "R47")
 					(unit 1)
 				)
 			)
@@ -31150,6 +31578,89 @@
 			(project "ampminer-hat"
 				(path "/c8a46b3e-d892-4950-9728-49cb8c39f49f"
 					(reference "C63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "R_Small_US_9")
+		(lib_id "Device:R_Small_US")
+		(at 398.78 285.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cf4424d3-8d14-466c-9049-df6c1a2fc386")
+		(property "Reference" "R48"
+			(at 400.56 285.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 400.56 287.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 398.78 285.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Datasheet" ""
+			(at 398.78 285.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 398.78 285.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 398.78 285.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "0eecbef9-1db6-4fad-84b3-72a467bcc452")
+		)
+		(pin "2"
+			(uuid "e2dd361b-b1fb-4b47-9daa-9fffc68c97c9")
+		)
+		(instances
+			(project "ampminer-hat"
+				(path "/c8a46b3e-d892-4950-9728-49cb8c39f49f"
+					(reference "R48")
 					(unit 1)
 				)
 			)
