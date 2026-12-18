@@ -19127,7 +19127,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Regulator_Linear:TLV75801PDBV")
 		(lib_id "Regulator_Linear:TLV75801PDBV")
 		(at 411.48 280.67 0)
 		(mirror y)
@@ -19165,6 +19164,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv758p.pdf"
 			(at 411.48 279.4 0)
@@ -19193,12 +19197,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TLV75801PDBVR"
 			(at 411.48 280.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f2960d88-7e59-479b-a479-66f53012a875")
@@ -19719,6 +19733,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "3e24bcd5-c878-4bb6-bfa2-718600a20921")
@@ -26280,6 +26299,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "7cc6e90b-a796-4512-a253-1f85bada530f")
@@ -30297,6 +30321,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 398.78 280.67 0)
@@ -30325,6 +30354,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ffc05c63-e531-4a79-b667-f57740501799")
@@ -31622,6 +31656,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 398.78 285.75 0)
@@ -31650,6 +31689,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "0eecbef9-1db6-4fad-84b3-72a467bcc452")
@@ -34778,7 +34822,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files no)
-		(dnp no)
+		(dnp yes)
 		(uuid "f35cd48e-6c83-48e6-9c42-c5bd3eddb618")
 		(property "Reference" "J16"
 			(at 269.24 207.01 0)
