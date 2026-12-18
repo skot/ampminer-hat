@@ -696,6 +696,17 @@
         "via_diameter": 0.5,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.127,
+        "name": "Flex",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.5,
+        "via_drill": 0.3
       }
     ],
     "meta": {
@@ -705,7 +716,24 @@
     "net_chain_netclasses": {},
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Flex",
+        "pattern": "/LCD_*"
+      },
+      {
+        "netclass": "Flex",
+        "pattern": "/CTP_*"
+      },
+      {
+        "netclass": "Flex",
+        "pattern": "/LED_*"
+      },
+      {
+        "netclass": "Flex",
+        "pattern": "Net-(J2-R5)"
+      }
+    ]
   },
   "pcbnew": {
     "find_by_properties": {
