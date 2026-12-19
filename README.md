@@ -1,6 +1,6 @@
 # Ampminer-hat
 
-![Ampminer-hat mounted on an Amlogic control board](doc/ampminer.png)
+![Ampminer-hat with its touchscreen, mounted on an Amlogic control board](doc/ampminer.png)
 
 Ampminer-hat is a USB-connected accessory board for Amlogic A113D miner control boards. It mounts above the control board on standoffs and adds a touchscreen, a USB hub with a port for a WiFi dongle, and an ESP32-S3 that drives the display.
 
