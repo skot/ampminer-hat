@@ -50729,78 +50729,14 @@
 		(uuid "8507d4ed-699d-4ecb-9cb6-d5b8b7cdd11d")
 	)
 	(gr_line
-		(start 160.160553 140.114447)
-		(end 160.160553 149.114447)
+		(start 159.660553 149.614447)
+		(end 167.160553 149.614447)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "2cc7481f-91fb-44d7-b5bb-f4d14beffb05")
-	)
-	(gr_arc
-		(start 160.160553 140.114447)
-		(mid 160.306997 139.760877)
-		(end 160.660553 139.614447)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "5d6af107-f905-44af-9c71-76357b676776")
-	)
-	(gr_arc
-		(start 160.160553 149.114447)
-		(mid 160.014104 149.467984)
-		(end 159.660553 149.614447)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "29c258be-1951-4702-b162-4e190ffdf102")
-	)
-	(gr_line
-		(start 166.160553 139.614447)
-		(end 160.660553 139.614447)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "eb818635-3045-4be3-9c62-5122c4cc5d1b")
-	)
-	(gr_arc
-		(start 166.160553 139.614447)
-		(mid 166.514136 139.760877)
-		(end 166.660553 140.114447)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "d91584bb-641e-4a4b-859b-412ced2b2d3c")
-	)
-	(gr_line
-		(start 166.660553 149.114447)
-		(end 166.660553 140.114447)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "98c8739e-0c72-46d0-a4ac-db45dfb5d906")
-	)
-	(gr_arc
-		(start 167.160553 149.614447)
-		(mid 166.807029 149.467984)
-		(end 166.660553 149.114447)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "9a3eb2a9-0b81-4b77-a4e6-b0bed729abf9")
+		(uuid "11d50920-7c69-4ab6-bc9c-6332d03c1224")
 	)
 	(gr_line
 		(start 167.160553 149.614447)
@@ -66893,21 +66829,17 @@
 	)
 	(group ""
 		(uuid "8def85b2-ae8d-4c6c-8ec2-f623e7112903")
-		(members "29c258be-1951-4702-b162-4e190ffdf102" "2cc7481f-91fb-44d7-b5bb-f4d14beffb05"
-			"2f36e168-ca79-4477-a52b-e4e8f2497798" "403935db-6ade-4450-bc75-ba71e653a78f"
-			"508e130a-5b68-49cf-b42f-28ea2e345aac" "5d6af107-f905-44af-9c71-76357b676776"
-			"654a7851-fb78-4bcc-8957-f4d2c5ec68fa" "67d415bb-0256-4c2b-90f2-5ddf5b884afb"
-			"72382f35-8573-4e64-b351-62bf4cb6a4f8" "8507d4ed-699d-4ecb-9cb6-d5b8b7cdd11d"
-			"92d9c5c1-0731-4910-84f7-f4e5364ab962" "98c8739e-0c72-46d0-a4ac-db45dfb5d906"
-			"9a3eb2a9-0b81-4b77-a4e6-b0bed729abf9" "9a559403-c609-4492-8f48-13869c0ea36e"
-			"a4d0c51c-9ffe-47cc-8b6d-8ebb9acb2bdb" "b2993caf-f95b-4156-9ac4-15725b308b93"
-			"b7c8e3eb-1551-41f1-afe1-3287a4e7ab03" "c41d773a-917c-4b87-a38b-d495d8bcdbcc"
-			"d0ae8c0a-e1f0-46da-8aaa-6d4c24b14bd4" "d91584bb-641e-4a4b-859b-412ced2b2d3c"
+		(members "2f36e168-ca79-4477-a52b-e4e8f2497798" "403935db-6ade-4450-bc75-ba71e653a78f"
+			"508e130a-5b68-49cf-b42f-28ea2e345aac" "654a7851-fb78-4bcc-8957-f4d2c5ec68fa"
+			"67d415bb-0256-4c2b-90f2-5ddf5b884afb" "72382f35-8573-4e64-b351-62bf4cb6a4f8"
+			"8507d4ed-699d-4ecb-9cb6-d5b8b7cdd11d" "92d9c5c1-0731-4910-84f7-f4e5364ab962"
+			"9a559403-c609-4492-8f48-13869c0ea36e" "a4d0c51c-9ffe-47cc-8b6d-8ebb9acb2bdb"
+			"b2993caf-f95b-4156-9ac4-15725b308b93" "b7c8e3eb-1551-41f1-afe1-3287a4e7ab03"
+			"c41d773a-917c-4b87-a38b-d495d8bcdbcc" "d0ae8c0a-e1f0-46da-8aaa-6d4c24b14bd4"
 			"e00194bb-f767-40b9-99e7-d23f2c194e7b" "e01ac030-ee63-4742-abf8-cd463e1f9eee"
 			"e2381565-feaf-4ac8-a09b-89acb14e91c1" "e34e38d2-933b-419f-ae8f-bf2a5275dde9"
 			"e3d306ec-f144-415d-90dd-c28f1c7789cf" "e4c4fe5d-0be8-4d16-9235-0ef00c5bcbe7"
-			"e51f4a83-f74f-4b13-95d3-13d4adfa4e38" "eb818635-3045-4be3-9c62-5122c4cc5d1b"
-			"f1b66b3c-00ea-40af-b20c-639aec472017"
+			"e51f4a83-f74f-4b13-95d3-13d4adfa4e38" "f1b66b3c-00ea-40af-b20c-639aec472017"
 		)
 	)
 	(embedded_fonts no)
