@@ -27793,7 +27793,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_QFP:Texas_TQFP-64-1EP_10x10mm_P0.5mm_EP8x8mm_Mask4.44x4.44mm_ThermalVias"
+		(property "Footprint" "ampminer:Texas_TQFP-64-1EP_10x10mm_P0.5mm_EP8x8mm_ThermalVias_0.3mm"
 			(at 312.42 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -30776,7 +30776,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm_ThermalVias"
+		(property "Footprint" "ampminer:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm_ThermalVias_0.3mm"
 			(at 490.22 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -32304,7 +32304,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_FFC-FPC:Jushuo_AFC07-S06FCA-00_1x6-1MP_P0.50_Horizontal"
+		(property "Footprint" "ampminer:Jushuo_AFC07-S06FCA-00_1x6-1MP_P0.50_Horizontal"
 			(at 500.38 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -33657,7 +33657,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-S3-WROOM-1U"
+		(property "Footprint" "ampminer:ESP32-S3-WROOM-1U_ThermalVias_0.3mm"
 			(at 165.1 185.42 0)
 			(hide yes)
 			(show_name no)
